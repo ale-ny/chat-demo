@@ -85,34 +85,17 @@
   </div>
 
   <!-- NICE CXone Chat Script -->
-  <script>
- (function (n,u) {
- window.CXoneDfo=n;
-  window[n]=window[n]||function(){
-  (window[n].q=window[n].q||[]).push(arguments)
-};
-window[n].u=u;
- let e=document.createElement("script");
- e.type="module";
-  e.src=u+"?"+Math.round(Date.now()/1e3/3600);
- document.head.appendChild(e);
+<script>
+(function(n,u){
+window.CXoneDfo=n,
+window[n]=window[n]||function(){(window[n].q=window[n].q||[]).push(arguments)},window[n].u=u,
+e=document.createElement("script"),e.type="module",e.src=u+"?"+Math.round(Date.now()/1e3/3600),
+document.head.appendChild(e)
 })('cxone','https://web-modules-de-na1.niceincontact.com/loader/1/loader.js');
 
-
-    cxone('init', '5009');
-    cxone('guide', 'init', '98eae3cd-25b9-425b-9b68-737cee53842b');
-    cxone('chat','setCaseCustomField','chat_entry', 'MXC'); 
-    cxone('chat','hideSystemMessages');
-    
-cxone('chat', 'onPushUpdate', 'CaseInboxAssigneeChanged', (payload) => {
-  console.log('CXone assignment event:', payload);
-
-  window.dataLayer = window.dataLayer || [];
-  window.dataLayer.push({
-    event: 'cxone_chat_assigned'
-  });
-});
-
-  </script>
+cxone('init', '7173');
+ cxone('guide', 'init', '0342b22f-9ad8-48f8-85af-4a7c85d3d03d');
+  
+</script>
 </body>
 </html>
