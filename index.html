@@ -86,17 +86,21 @@
 
   <!-- NICE CXone Chat Script -->
 <script>
-(function(n,u){
+(function (n,u) {
 window.CXoneDfo=n,
 window[n]=window[n]||function(){(window[n].q=window[n].q||[]).push(arguments)},window[n].u=u,
 e=document.createElement("script"),e.type="module",e.src=u+"?"+Math.round(Date.now()/1e3/3600),
-document.head.appendChild(e)
+document.head.appendChild(e);
 })('cxone','https://web-modules-de-na1.niceincontact.com/loader/1/loader.js');
 
-cxone('init', '7173');
-cxone('guide', 'init', '0342b22f-9ad8-48f8-85af-4a7c85d3d03d');
-cxone('guide', 'setCustomCss', '[data-selector="PRECONTACT_SURVEY_ICON"] {background-size: 150px 75px !important;width: 150px !important; height: 75px !important;}');
-  
+    cxone('init', '5353');
+    cxone('guide', 'init', '10e0709a-d89e-4948-9b5e-19324a0fac18');
+    cxone('guide', 'setFullDisplay');
+    cxone('guide', 'setCustomCss', '[data-selector="GUIDE_SINGLE_MENU_CLOSE_BUTTON"] {display: none !important;}');
+    cxone('guide','hidePreSurvey');
+    cxone('guide','setCustomFields', {customerName: {value:'Skybox Test', hidden: true}});
+    cxone('guide','setCustomFields', {contactCustomFields:[{ident:'email', value: 'test@test.com', hidden:true}, {ident: 'studentid', value: '00004546', hidden:true}, {ident: 'reason', value: 'reason for contact is here', hidden:true}, {ident: 'bot_summary', value: 'summary from the bot is here', hidden:true}]});
+
 </script>
 </body>
 </html>
