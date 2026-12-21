@@ -100,7 +100,11 @@ document.head.appendChild(e);
     cxone('guide','hidePreSurvey');
     cxone('guide','setCustomFields', {customerName: {value:'Skybox Test', hidden: false}});
     cxone('guide','setCustomFields', {contactCustomFields:[{ident:'email', value: 'test@test.com', hidden:false}, {ident: 'studentid', value: '00004546', hidden:false}, {ident: 'reason', value: 'reason for contact is here', hidden:false}, {ident: 'bot_summary', value: 'summary from the bot is here', hidden:false}]});
-
+    cxone('chat','hideMinimizeButton');
+    cxone('chat','setCustomerName', 'Skybox Test');
+    cxone('chat','setContactCustomFields', { customFieldIdent: 'email', secondCustomFieldIdent: 'test@test.com'}, { customFieldIdent: 'studentid', secondCustomFieldIdent: '00004546'}, { customFieldIdent: 'reason', secondCustomFieldIdent: 'reason for contact is here'},, { customFieldIdent: 'bot_summary', secondCustomFieldIdent: 'summary from the bot is here'} );
+ 
+  
 </script>
 </body>
 </html>
